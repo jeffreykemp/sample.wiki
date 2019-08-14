@@ -1,1 +1,3 @@
-Welcome to the sample wiki!
+This repository is a dumping ground for various sample code, examples and utilities that I've found useful. Some of it was written by me, some was grabbed from various other sources. Some of it is a work in progress, or merely a proof of concept. No warranties, use at your own risk.
+
+> Blog: https://jeffkemponoracle.com
