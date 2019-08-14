@@ -1,5 +1,7 @@
 ## Create a dropdown menu on an APEX page
 
+As per: https://apex.oracle.com/pls/apex/f?p=42:1306
+
 1. Create a List (Shared Components)
 
    * Set target to URL:
