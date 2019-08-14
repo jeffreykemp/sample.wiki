@@ -40,7 +40,9 @@
 
    P1_MODAL_URL will be set to something like:
    ````
-   javascript:apex.navigation.dialog('f?p=100:2:1155464454546544::NO::P2_RECORD_ID:1234\u0026cs=1sEhYblablabla\u0026p_dialog_cs=tXJ756blablabla',{title:'Page Title',height:'auto',width:'720',maxWidth:'960',modal:true,dialog:null},'t-Dialog-page--standard '+'',this);
+   javascript:apex.navigation.dialog('f?p=100:2:1155464454546544::NO::P2_RECORD_ID:1234\u0026cs=1sEhYblablabla\u0026p_dialog_cs=tXJ756blablabla'
+     ,{title:'Page Title',height:'auto',width:'720',maxWidth:'960',modal:true,dialog:null}
+     ,'t-Dialog-page--standard '+'',this);
    ````
 
 3. Set the list action
