@@ -30,6 +30,8 @@
 
 1. Create a hidden item, e.g. `P1_MODAL_URL`
 
+   Note - a separate item will be needed for each target page.
+
 2. Add a Before Header process with PL/SQL
 
    (if the target page is page 2, and it needs the record ID passed to it)
