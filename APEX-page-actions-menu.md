@@ -28,7 +28,7 @@
    * Selection Type: JavaScript Expression
    * JavaScript Expression: `document`
    * True Action: Execute JavaScript Code
-     `apex.page.submit({request:this.data,showWait:true});`
+     `apex.submit({request:this.data,showWait:true});`
 
 ## Open a Modal page
 
@@ -64,7 +64,7 @@
        break;
 
      default:
-       apex.page.submit({request:this.data,showWait:true});
+       apex.submit({request:this.data,showWait:true});
    }
    ````
 
@@ -83,6 +83,6 @@
        break;
 
      default:
-       apex.page.submit({request:this.data,showWait:true});
+       apex.submit({request:this.data,showWait:true});
    }
    ````
