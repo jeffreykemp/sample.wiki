@@ -2,6 +2,8 @@
 
 > Adapted from: https://apex.oracle.com/pls/apex/f?p=42:1306
 
+> Blog post: https://jeffkemponoracle.com/2019/08/menu-popup-with-declarative-list/
+
 1. Create a List (Shared Components)
 
    * Set target to URL:
