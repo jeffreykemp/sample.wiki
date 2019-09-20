@@ -48,11 +48,11 @@ if (arr.length > 0) {
 
 ## Get Selected Records
 
-1. Create a hidden item on the page, e.g. P1_SELECTED
+1. Create a hidden item on the page, e.g. `P1_SELECTED`
 
-2. Add a Dynamic Action to the interactive grid region - on Select Change [Interactive Grid]
+2. Add a Dynamic Action to the interactive grid region - on **Select Change [Interactive Grid]**
 
-3. Action is Execute JavaScript Code ("ID" is the column name for the record identifier or whatever data you want to get):
+3. Add an Action **Execute JavaScript Code** ("ID" is the column name for the record identifier or whatever data you want to get):
 
 ```
 var i, selectedIds = ":", model = this.data.model;
@@ -62,7 +62,7 @@ for ( i = 0; i < this.data.selectedRecords.length; i++ ) {
 $s("P1_SELECTED", selectedIds); 
 ```
 
-Sample PL/SQL code to parse P1_SELECTED:
+Sample PL/SQL code to parse `P1_SELECTED`:
 
 ```
 declare
