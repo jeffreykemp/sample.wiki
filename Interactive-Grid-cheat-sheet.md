@@ -1,7 +1,7 @@
 ## Get the model from an interactive grid
 
 ```
-var widget = apex.region('transaction_lines').widget();
+var widget = apex.region('myregionid').widget();
 var model = widget.interactiveGrid('getViews','grid').model;
 ```
 
