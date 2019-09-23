@@ -7,5 +7,7 @@
 2. Add this to **Execute when Page Loads**
 
        $(".sharelink").each(function(){
-           this.innerHTML = window.location.origin + window.location.pathname + "?p=" + this.innerHTML;
+           this.innerHTML = window.location.origin
+                          + window.location.pathname
+                          + "?p=" + this.innerHTML;
        });
