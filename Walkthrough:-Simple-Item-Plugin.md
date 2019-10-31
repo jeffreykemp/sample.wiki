@@ -1,5 +1,7 @@
 # Walkthrough: Item plugin to embed a Trello card.
 
+![Trello card plugin screenshot](https://github.com/jeffreykemp/sample/raw/master/apex-plugins/trello_card_plugin.png)
+
 1. Look up the documentation on how to embed a Trello card in a website. https://developers.trello.com/docs/cards
 2. Create an application. Add a static content region to the page.
 3. Copy the sample HTML from the Trello docs. Subsitute a URL for a valid Trello card.
