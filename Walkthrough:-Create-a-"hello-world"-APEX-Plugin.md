@@ -1,11 +1,13 @@
-> WORK IN PROGRESS
-
 This tutorial/walkthrough will guide you to create your first APEX plugin. Having completed this tutorial you will be familiar with the process of creating a plugin from scratch and customising it. The walkthrough assumes you are already familiar with using APEX to build applications. The steps were tested in APEX 19.1 but they should work much the same in other releases.
 
-Pre-requisites:
+### Pre-requisites
 
 * access to an APEX workspace
 * a sample table with some data, e.g. "EMP"
+
+> Tip: when you get to a step that says "Test", make sure to test your work so far. If anything doesn't work, don't try to push on to the next step - take the time to understand what's gone wrong and correct it.
+
+### Instructions
 
 1. Login to your workspace in APEX.
 2. In the Application Builder, Create a New Application. It just needs a name, nothing fancy.
@@ -16,7 +18,8 @@ Pre-requisites:
            htp.p(r.ename || ' ');
        end loop;
 
-5. Save and run the page to test it.
+5. Save and run the page to **test** it.
+
 6. Go to https://github.com/Dani3lSun/apex-plugin-templates
 7. Download the zip or clone it in your git client
 8. In APEX, go to Shared Components, Plugins
@@ -26,7 +29,8 @@ Pre-requisites:
 12. Apply Changes
 13. On Page 1, drag and drop the plugin region onto the page
 14. Title = "List All The Things"
-15. Test. Examine the HTML generated in the region.
+15. **Test.** Examine the HTML generated in the region.
+
 16. Comment-out the `apex_css.add_file` code
 17. Modify render_region at this point:
 
@@ -39,7 +43,8 @@ Pre-requisites:
         end loop;
         sys.htp.p('</div>');
 
-18. Test
+18. **Test**
+
 19. In `render_region`, replace the `add_onload_code` portion:
 
         apex_javascript.add_onload_code(p_code => 'listAllTheThings.init(' ||
@@ -105,7 +110,8 @@ Pre-requisites:
 
 23. On page 1, add a REFRESH button to the region
 24. Dynamic action on button click to Refresh the plugin region
-25. Test. Examine using Network inspector the ajax call, and its response.
+25. **Test.** Using Network inspector, after clicking the Refresh button examine the ajax call, and its response.
+
 26. Change the `add_onload_code` bit to this:
  
         apex_javascript.add_onload_code(p_code => 'listAllTheThings.init(' ||
@@ -127,4 +133,4 @@ Pre-requisites:
         #PLUGIN_FILES#listAllTheThings.js
 
 28. On page 1, set the plugin attributes (attr1 and attr2).
-29. Test. Examine the HTML generated. Examine the call to `listAllTheThings.init`.
+29. **Test.** Examine the HTML generated. Examine the call to `listAllTheThings.init`.
