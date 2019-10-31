@@ -1,6 +1,16 @@
 # Walkthrough: Item plugin to embed a Trello card.
 
+This tutorial/walkthrough will guide you to create a simple APEX item plugin. The walkthrough assumes you are already familiar with using APEX to build applications. The steps were tested in APEX 19.1 but they should work much the same in other releases.
+
+### Pre-requisites
+
+* access to an APEX workspace
+
+> Tip: when you get to a step that says "Test", make sure to test your work so far. If anything doesn't work, don't try to push on to the next step - take the time to understand what's gone wrong and correct it. What you learn in the process will be invaluable.
+
 ![Trello card plugin screenshot](https://github.com/jeffreykemp/sample/raw/master/apex-plugins/trello_card_plugin.png)
+
+### Instructions
 
 1. Look up the documentation on how to embed a Trello card in a website. https://developers.trello.com/docs/cards
 2. Create an application. Add a static content region to the page.
@@ -50,7 +60,7 @@
                                       p_version        => NULL,
                                       p_skip_extension => true);
 
-20. Remove the `<script>` tag from `l_html_string`.
+20. Remove the script tag from `l_html_string` - i.e. delete all of "`<script src="https://p.trellocdn.com/embed.min.js"></script>`".
 21. **Test.**
 
 22. Improve the plugin's customisability by adding a `div` with `name`, `id` and other attributes:
@@ -66,4 +76,4 @@
           l_html_string := l_html_string || '</blockquote>';
           l_html_string := l_html_string || '</div>';
 
-23. **Test.**
+23. **Test.** Examine the HTML that was generated.
