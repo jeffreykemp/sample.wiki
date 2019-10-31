@@ -28,7 +28,7 @@ This tutorial/walkthrough will guide you to create a simple APEX item plugin. Th
 7. In APEX, go to Shared Components, Plugins
 8. Create a new Item Plugin by importing `item_type_plugin_item_template.sql` (from https://github.com/Dani3lSun/apex-plugin-templates)
 9. Change the Name = "Trello Card"
-10. Internal Name = "JK64.TRELLO_CARD"
+10. Internal Name = "SAMPLE.TRELLO_CARD"
 11. Comment out the calls to `apex_javascript` and `apex_css`.
 12. Replace the code setting `l_html_string`:
 
