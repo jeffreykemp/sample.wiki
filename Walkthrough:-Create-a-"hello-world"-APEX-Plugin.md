@@ -5,7 +5,7 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
 * access to an APEX workspace
 * a sample table with some data, e.g. "EMP"
 
-> Tip: when you get to a step that says "Test", make sure to test your work so far. If anything doesn't work, don't try to push on to the next step - take the time to understand what's gone wrong and correct it.
+> Tip: when you get to a step that says "Test", make sure to test your work so far. If anything doesn't work, don't try to push on to the next step - take the time to understand what's gone wrong and correct it. What you learn in the process will be invaluable.
 
 ### Instructions
 
@@ -58,47 +58,47 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
 
 20. Add this to `ajax_region`:
 
-        l_buffer varchar2(32767);
-      BEGIN
-        apex_debug.message('ajax_region');
+          l_buffer varchar2(32767);
+        BEGIN
+          apex_debug.message('ajax_region');
 
-        for r in (select ename from emp order by dbms_random.random) loop
-          l_buffer := l_buffer || ' ' || r.ename;
-        end loop;
-        l_buffer := ltrim(l_buffer);
+          for r in (select ename from emp order by dbms_random.random) loop
+            l_buffer := l_buffer || ' ' || r.ename;
+          end loop;
+          l_buffer := ltrim(l_buffer);
 
-        sys.owa_util.mime_header('text/plain', false);
-        sys.htp.p('Cache-Control: no-cache');
-        sys.htp.p('Pragma: no-cache');
-        sys.owa_util.http_header_close;
+          sys.owa_util.mime_header('text/plain', false);
+          sys.htp.p('Cache-Control: no-cache');
+          sys.htp.p('Pragma: no-cache');
+          sys.owa_util.http_header_close;
 
-        sys.htp.p('{"names":"' || l_buffer || '"}');
+          sys.htp.p('{"names":"' || l_buffer || '"}');
 
 21. Create a file **listAllTheThings.js** with the following contents, and upload it to the plugin:
 
-      var listAllTheThings = {
+        var listAllTheThings = {
 
-          init: function (regionId, a) {
-              apex.debug("listAllTheThings.init", a.attr1, a.attr2);
-              apex.jQuery("#"+regionId).bind("apexrefresh",function(){
-                  listAllTheThings.refresh(regionId, a);
-              });
-          },
-          
-          refresh: function (regionId, a) {
-              apex.debug("listAllTheThings.refresh", a.attr1, a.attr2);
-              apex.server.plugin
-                (a.ajaxIdentifier
-                ,{ pageItems: a.ajaxItems }
-                ,{ dataType: "json"
-                  ,success: function( pData ) {
-                    apex.debug("success names="+pData.names);
-                    $("#"+regionId+"_myregion").html(pData.names);
-                    apex.jQuery("#"+regionId).trigger("apexafterrefresh");
-                  }
-                } );
-          }
-      };
+            init: function (regionId, a) {
+                apex.debug("listAllTheThings.init", a.attr1, a.attr2);
+                apex.jQuery("#"+regionId).bind("apexrefresh",function(){
+                    listAllTheThings.refresh(regionId, a);
+                });
+            },
+            
+            refresh: function (regionId, a) {
+                apex.debug("listAllTheThings.refresh", a.attr1, a.attr2);
+                apex.server.plugin
+                  (a.ajaxIdentifier
+                  ,{ pageItems: a.ajaxItems }
+                  ,{ dataType: "json"
+                    ,success: function( pData ) {
+                      apex.debug("success names="+pData.names);
+                      $("#"+regionId+"_myregion").html(pData.names);
+                      apex.jQuery("#"+regionId).trigger("apexafterrefresh");
+                    }
+                  } );
+            }
+        };
 
 22. In `render_region`, modify the javascript `add_library` call:
 
