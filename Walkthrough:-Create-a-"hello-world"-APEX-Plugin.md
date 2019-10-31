@@ -45,7 +45,7 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
         end loop;
         sys.htp.p('</div>');
 
-18. **Test**
+18. **Test.**
 
 19. In `render_region`, replace the `add_onload_code` portion:
 
@@ -135,4 +135,4 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
         #PLUGIN_FILES#listAllTheThings.js
 
 28. On page 1, set the plugin attributes (attr1 and attr2).
-29. **Test.** Examine the HTML generated. Examine the call to `listAllTheThings.init`.
+29. **Test.**  It should look more or less like the image at the top of this page. Examine the HTML generated. Examine the call to `listAllTheThings.init`.
