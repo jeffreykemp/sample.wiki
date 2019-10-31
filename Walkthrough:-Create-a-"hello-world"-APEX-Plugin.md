@@ -7,6 +7,8 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
 
 > Tip: when you get to a step that says "Test", make sure to test your work so far. If anything doesn't work, don't try to push on to the next step - take the time to understand what's gone wrong and correct it. What you learn in the process will be invaluable.
 
+![Basic plugin screenshot](https://github.com/jeffreykemp/sample/raw/master/apex-plugins/basic_plugin.png)
+
 ### Instructions
 
 1. Login to your workspace in APEX.
