@@ -11,7 +11,7 @@
 
 4. **Test.**
 
-5. Create a new Item Plugin. Start by importing `item_type_plugin_item_template.sql`
+5. Create a new Item Plugin. Start by importing `item_type_plugin_item_template.sql` (from https://github.com/Dani3lSun/apex-plugin-templates)
 6. Name = "Trello Card"
 7. Internal Name = "JK64.TRELLO_CARD"
 8. Comment out the calls to `apex_javascript` and `apex_css`.
