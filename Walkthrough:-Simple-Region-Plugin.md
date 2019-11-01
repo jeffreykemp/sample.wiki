@@ -1,4 +1,4 @@
-# Walkthrough: Create a "hello world" APEX Plugin
+# Walkthrough #1: Create a "hello world" APEX Plugin
 
 * Intro: https://jeffkemponoracle.com/2019/11/getting-started-with-apex-plugins/
 
