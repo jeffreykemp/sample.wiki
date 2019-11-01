@@ -1,4 +1,7 @@
-# Walkthrough: Item plugin to embed a Trello card.
+# Walkthrough #2: Item plugin to embed a Trello card.
+
+* Intro: https://jeffkemponoracle.com/2019/11/getting-started-with-apex-plugins/
+* Walkthrough #1: https://github.com/jeffreykemp/sample/wiki/Walkthrough:-Simple-Region-Plugin
 
 This tutorial/walkthrough will guide you to create a simple APEX item plugin. The walkthrough assumes you are already familiar with using APEX to build applications. The steps were tested in APEX 19.1 but they should work much the same in other releases.
 
