@@ -140,3 +140,5 @@ This tutorial/walkthrough will guide you to create your first APEX plugin. Havin
 
 28. On page 1, set the plugin attributes (attr1 and attr2).
 29. **Test.**  It should look more or less like the image at the top of this page. Examine the HTML generated. Examine the call to `listAllTheThings.init`.
+
+* Walkthrough #2: https://github.com/jeffreykemp/sample/wiki/Walkthrough:-Simple-Item-Plugin
